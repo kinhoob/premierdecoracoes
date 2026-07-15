@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premier Style Decorações | Móveis em Fibra Sintética e Corda Náutica</title>
+<meta name="description" content="Móveis exclusivos em fibra sintética e corda náutica para varandas, piscinas e áreas externas. Fabricação própria em Pernambuco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== SVG SPRITE (icons + patterns, hidden) ===== -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+<defs>
+  <!-- Weave / fiber texture pattern used across product tiles -->
+  <pattern id="weave" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="16" height="16" fill="transparent"/>
+    <line x1="0" y1="0" x2="0" y2="16" stroke="currentColor" stroke-width="3" opacity="0.14"/>
+    <line x1="8" y1="0" x2="8" y2="16" stroke="currentColor" stroke-width="3" opacity="0.09"/>
+  </pattern>
+
+  <!-- Icon: swing / balanço -->
+  <symbol id="icon-balanco" viewBox="0 0 64 64">
+    <path d="M10 6 L14 6 L20 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M54 6 L50 6 L44 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M18 40 Q32 48 46 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="32" cy="44" rx="16" ry="4.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <path d="M8 6 H56" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Icon: chaise -->
+  <symbol id="icon-chaise" viewBox="0 0 64 64">
+    <path d="M6 40 L18 22 Q20 18 26 18 H50" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M6 40 H54 Q58 40 58 44 V48 H6 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="10" y1="48" x2="10" y2="54" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="52" y1="48" x2="52" y2="54" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Icon: sofa set / conjunto -->
+  <symbol id="icon-conjunto" viewBox="0 0 64 64">
+    <path d="M10 30 V46 H54 V30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M10 30 Q10 20 20 20 H44 Q54 20 54 30" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <line x1="10" y1="46" x2="10" y2="52" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="54" y1="46" x2="54" y2="52" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="6" y1="34" x2="10" y2="34" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="54" y1="34" x2="58" y2="34" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Icon: table / mesa -->
+  <symbol id="icon-mesa" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="20" rx="24" ry="7" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <line x1="14" y1="22" x2="18" y2="52" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="50" y1="22" x2="46" y2="52" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="12" y1="46" x2="52" y2="46" stroke="currentColor" stroke-width="2" opacity="0.7"/>
+  </symbol>
+
+  <!-- Icon: pool chair -->
+  <symbol id="icon-piscina" viewBox="0 0 64 64">
+    <path d="M8 34 Q8 24 20 24 H40 Q50 24 50 34" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <path d="M8 34 H50 V40 H8 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="12" y1="40" x2="12" y2="48" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="46" y1="40" x2="46" y2="48" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M4 52 Q10 48 16 52 Q22 56 28 52 Q34 48 40 52 Q46 56 52 52 Q56 50 60 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Icon: personalizado / ruler+pencil -->
+  <symbol id="icon-personalizado" viewBox="0 0 64 64">
+    <rect x="12" y="12" width="40" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <path d="M20 44 L38 18 L46 26 L28 46 Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <line x1="34" y1="22" x2="42" y2="30" stroke="currentColor" stroke-width="2"/>
+  </symbol>
+
+  <!-- Icon: check -->
+  <symbol id="icon-check" viewBox="0 0 24 24">
+    <path d="M4 13 L9 18 L20 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <!-- Icon: whatsapp -->
+  <symbol id="icon-whats" viewBox="0 0 32 32">
+    <path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.6.8 5 2.1 7L3 29l6.7-2.3c1.9 1.1 4.1 1.7 6.3 1.7 7 0 12.7-5.6 12.7-12.5S23 3 16 3zm0 22.6c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.4 1.3-3.9-.3-.4c-1.2-1.8-1.8-3.9-1.8-6 0-5.9 4.9-10.7 10.9-10.7S27 9.9 27 15.8 22 25.6 16 25.6zm6-8.1c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2s-.9 1.1-1.1 1.3-.4.2-.7.1c-1.9-.8-3.2-1.9-4.5-4.1-.3-.5.3-.5.9-1.6.1-.2 0-.4-.1-.6s-.9-2.1-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.5s-1.3 1.3-1.3 3.1 1.3 3.6 1.5 3.8c.2.2 2.6 4 6.3 5.4 3.1 1.2 3.7 1 4.4.9.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/>
+  </symbol>
+
+  <!-- Icon: star -->
+  <symbol id="icon-star" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12 2l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 18l-6.4 3.7 1.4-7.2-5.3-5 7.2-.9z"/>
+  </symbol>
+
+  <!-- Icon: pin -->
+  <symbol id="icon-pin" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s7-6.6 7-12a7 7 0 10-14 0c0 5.4 7 12 7 12z"/>
+    <circle cx="12" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  </symbol>
+
+  <!-- Icon: phone -->
+  <symbol id="icon-phone" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M7 3h3l1.5 4.5-2 1.7a12 12 0 006.3 6.3l1.7-2L21 15v3a2 2 0 01-2 2C11.8 20 4 12.2 4 5a2 2 0 012-2z"/>
+  </symbol>
+
+  <!-- Icon: instagram -->
+  <symbol id="icon-insta" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    <circle cx="17.2" cy="6.8" r="1" fill="currentColor"/>
+  </symbol>
+
+  <!-- Icon: arrow up -->
+  <symbol id="icon-up" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M6 14l6-6 6 6"/>
+  </symbol>
+
+  <!-- Icon: close -->
+  <symbol id="icon-close" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M5 5l14 14M19 5L5 19"/>
+  </symbol>
+
+  <!-- Icon: chevron -->
+  <symbol id="icon-chevron" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+  </symbol>
+</defs>
+</svg>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header__inner container">
+    <a href="#topo" class="brand" aria-label="Premier Style Decorações — início">
+      <span class="brand__mark">P</span>
+      <span class="brand__name">Premier <em>Style</em></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#topo" class="nav__link">Início</a>
+      <a href="#produtos" class="nav__link">Produtos</a>
+      <a href="#personalizados" class="nav__link">Personalizados</a>
+      <a href="#sobre" class="nav__link">Sobre</a>
+      <a href="#contato" class="nav__link">Contato</a>
+    </nav>
+
+    <div class="header__actions">
+      <a href="https://wa.me/5581992413253" target="_blank" rel="noopener" class="btn btn--whats">
+        <svg width="18" height="18"><use href="#icon-whats"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- mobile drawer -->
+  <div class="drawer" id="drawer">
+    <a href="#topo" class="drawer__link">Início</a>
+    <a href="#produtos" class="drawer__link">Produtos</a>
+    <a href="#personalizados" class="drawer__link">Personalizados</a>
+    <a href="#sobre" class="drawer__link">Sobre</a>
+    <a href="#contato" class="drawer__link">Contato</a>
+    <a href="https://wa.me/5581992413253" target="_blank" rel="noopener" class="btn btn--whats drawer__whats">
+      <svg width="18" height="18"><use href="#icon-whats"/></svg> Falar no WhatsApp
+    </a>
+  </div>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="topo">
+  <div class="hero__bg" id="heroBg"></div>
+  <div class="hero__scrim"></div>
+  <div class="hero__rope-top" aria-hidden="true"></div>
+  <div class="hero__content container">
+    <p class="eyebrow eyebrow--light fade-el" data-fade="up" data-delay="0">Fibra sintética &amp; corda náutica</p>
+    <h1 class="hero__title fade-el" data-fade="up" data-delay="120">Conforto e sofisticação para transformar seus ambientes.</h1>
+    <p class="hero__subtitle fade-el" data-fade="up" data-delay="240">Especialistas em móveis de fibra sintética e corda náutica.</p>
+    <div class="hero__actions fade-el" data-fade="up" data-delay="360">
+      <a href="#produtos" class="btn btn--primary ripple">Ver Catálogo</a>
+      <a href="https://wa.me/5581992413253" target="_blank" rel="noopener" class="btn btn--ghost-light ripple">Solicitar Orçamento</a>
+    </div>
+  </div>
+  <a href="#categorias" class="hero__scroll" aria-label="Rolar para baixo">
+    <svg width="20" height="20"><use href="#icon-chevron"/></svg>
+  </a>
+</section>
+
+<!-- ===== ROPE DIVIDER ===== -->
+<div class="rope-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 40" preserveAspectRatio="none">
+    <path class="rope-strand rope-strand--b" d="M0,20 C100,40 200,0 300,20 C400,40 500,0 600,20 C700,40 800,0 900,20 C1000,40 1100,0 1200,20"/>
+    <path class="rope-strand rope-strand--a" d="M0,20 C100,0 200,40 300,20 C400,0 500,40 600,20 C700,0 800,40 900,20 C1000,0 1100,40 1200,20"/>
+  </svg>
+</div>
+
+<!-- ===== CATEGORIAS ===== -->
+<section class="cats" id="categorias">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Nossa coleção</p>
+      <h2 class="section-title">Encontre a peça certa para o seu espaço<span class="rope-underline"></span></h2>
+    </div>
+
+    <div class="cats__row" id="catRow">
+      <button class="cat-pill is-active" data-cat="todos">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-conjunto"/></svg></span>
+        Todos
+      </button>
+      <button class="cat-pill" data-cat="balancos">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-balanco"/></svg></span>
+        Balanços
+      </button>
+      <button class="cat-pill" data-cat="chaise">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-chaise"/></svg></span>
+        Chaise
+      </button>
+      <button class="cat-pill" data-cat="conjuntos">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-conjunto"/></svg></span>
+        Conjuntos
+      </button>
+      <button class="cat-pill" data-cat="mesas">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-mesa"/></svg></span>
+        Mesas
+      </button>
+      <button class="cat-pill" data-cat="piscina">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-piscina"/></svg></span>
+        Cad. de Piscina
+      </button>
+      <button class="cat-pill" data-cat="personalizados">
+        <span class="cat-pill__icon"><svg width="26" height="26"><use href="#icon-personalizado"/></svg></span>
+        Personalizados
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUTOS ===== -->
+<section class="products" id="produtos">
+  <div class="container">
+    <div class="products__grid" id="productsGrid"><!-- injetado via JS --></div>
+  </div>
+</section>
+
+<!-- ===== PROJETOS REALIZADOS ===== -->
+<section class="projects" id="projetos">
+  <div class="container">
+    <div class="section-head section-head--light">
+      <p class="eyebrow eyebrow--light">Portfólio</p>
+      <h2 class="section-title section-title--light">Projetos realizados<span class="rope-underline rope-underline--light"></span></h2>
+      <p class="section-desc">Ambientes reais, entregues em Recife e em todo o litoral de Pernambuco.</p>
+    </div>
+    <div class="masonry" id="masonry"><!-- injetado via JS --></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Fechar"><svg width="22" height="22"><use href="#icon-close"/></svg></button>
+  <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Anterior"><svg width="26" height="26" style="transform:rotate(180deg)"><use href="#icon-chevron"/></svg></button>
+  <figure class="lightbox__figure">
+    <div class="lightbox__img" id="lightboxImg"></div>
+    <figcaption id="lightboxCaption"></figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Próxima"><svg width="26" height="26"><use href="#icon-chevron"/></svg></button>
+</div>
+
+<!-- ===== PERSONALIZADOS ===== -->
+<section class="custom" id="personalizados">
+  <div class="container custom__wrap">
+    <div class="custom__visual reveal" data-reveal="left">
+      <div class="custom__badge">
+        <svg width="46" height="46"><use href="#icon-personalizado"/></svg>
+      </div>
+      <div class="custom__swatches">
+        <span class="swatch swatch--1"></span>
+        <span class="swatch swatch--2"></span>
+        <span class="swatch swatch--3"></span>
+      </div>
+    </div>
+    <div class="custom__text reveal" data-reveal="right">
+      <p class="eyebrow">Sob medida</p>
+      <h2 class="section-title">Seu projeto, sua fibra, sua cor.<span class="rope-underline"></span></h2>
+      <p class="section-desc">Da estrutura ao trançado, cada peça personalizada é desenhada com você: dimensões, paleta de cores e acabamento em corda náutica pensados para o seu ambiente — de uma varanda de apartamento a uma área de piscina completa.</p>
+      <a href="https://wa.me/5581992413253?text=Ol%C3%A1!%20Quero%20um%20projeto%20personalizado." target="_blank" rel="noopener" class="btn btn--primary ripple">Solicitar projeto personalizado</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DIFERENCIAIS ===== -->
+<section class="perks">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Por que a Premier</p>
+      <h2 class="section-title">Diferenciais que sustentam cada peça<span class="rope-underline"></span></h2>
+    </div>
+    <div class="perks__grid">
+      <div class="perk reveal" data-reveal="up">
+        <span class="perk__check"><svg width="16" height="16"><use href="#icon-check"/></svg></span>
+        <h3>Fabricação própria</h3>
+        <p>Do trançado à montagem final, tudo é feito em nosso próprio ateliê.</p>
+      </div>
+      <div class="perk reveal" data-reveal="up" data-delay="80">
+        <span class="perk__check"><svg width="16" height="16"><use href="#icon-check"/></svg></span>
+        <h3>Materiais de alta qualidade</h3>
+        <p>Estruturas resistentes à maresia, ao sol e à umidade do dia a dia.</p>
+      </div>
+      <div class="perk reveal" data-reveal="up" data-delay="160">
+        <span class="perk__check"><svg width="16" height="16"><use href="#icon-check"/></svg></span>
+        <h3>Fibra sintética premium</h3>
+        <p>Trançado denso, cor fixada e toque agradável, sem lascar ou desbotar.</p>
+      </div>
+      <div class="perk reveal" data-reveal="up" data-delay="240">
+        <span class="perk__check"><svg width="16" height="16"><use href="#icon-check"/></svg></span>
+        <h3>Corda náutica</h3>
+        <p>Acabamento robusto de origem marítima, feito para áreas externas.</p>
+      </div>
+      <div class="perk reveal" data-reveal="up" data-delay="320">
+        <span class="perk__check"><svg width="16" height="16"><use href="#icon-check"/></svg></span>
+        <h3>Atendimento personalizado</h3>
+        <p>Acompanhamento direto com você, do orçamento até a entrega.</p>
+      </div>
+      <div class="perk reveal" data-reveal="up" data-delay="400">
+        <span class="perk__check"><svg width="16" height="16"><use href="#icon-check"/></svg></span>
+        <h3>Entrega para todo Pernambuco</h3>
+        <p>Levamos conforto até a sua casa, litoral ou interior.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS ===== -->
+<section class="testi" id="sobre">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Quem já viveu a experiência</p>
+      <h2 class="section-title">Depoimentos<span class="rope-underline"></span></h2>
+    </div>
+
+    <div class="testi__slider" id="testiSlider">
+      <div class="testi__track" id="testiTrack"><!-- injetado via JS --></div>
+      <div class="testi__dots" id="testiDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section class="cta-final">
+  <div class="container cta-final__inner">
+    <h2 class="reveal" data-reveal="up">Vamos transformar seu ambiente?</h2>
+    <a href="https://wa.me/5581992413253?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn btn--dark btn--lg ripple reveal" data-reveal="up" data-delay="120">
+      <svg width="20" height="20"><use href="#icon-whats"/></svg>
+      Solicitar orçamento via WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contato">
+  <div class="container footer__grid">
+    <div class="footer__col">
+      <a href="#topo" class="brand brand--footer">
+        <span class="brand__mark">P</span>
+        <span class="brand__name">Premier <em>Style</em></span>
+      </a>
+      <p class="footer__desc">Premier Style Decorações — móveis em fibra sintética e corda náutica, feitos à mão em Pernambuco.</p>
+      <div class="footer__social">
+        <a href="https://instagram.com/premier.moveis.decoracoes/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20"><use href="#icon-insta"/></svg></a>
+        <a href="https://wa.me/5581992413253" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20"><use href="#icon-whats"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contato</h4>
+      <p><svg width="16" height="16"><use href="#icon-phone"/></svg> +55 81 99241-3253</p>
+      <p><svg width="16" height="16"><use href="#icon-pin"/></svg> Recife — PE, Brasil</p>
+    </div>
+
+    <div class="footer__col">
+      <h4>Links rápidos</h4>
+      <a href="#topo">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#personalizados">Personalizados</a>
+      <a href="#contato">Contato</a>
+    </div>
+
+    <div class="footer__col footer__col--map">
+      <h4>Localização</h4>
+      <div class="footer__map">
+        <iframe title="Mapa Premier Style Decorações" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-34.94%2C-8.10%2C-34.85%2C-8.03&layer=mapnik&marker=-8.065%2C-34.895">
+        </iframe>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Premier Style Decorações. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Voltar ao topo">
+  <svg width="20" height="20"><use href="#icon-up"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
