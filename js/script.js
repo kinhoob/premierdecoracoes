@@ -13,26 +13,27 @@
   var PRODUCTS = [
     { cat:'balancos', icon:'icon-balanco', tint:'cat-balancos', name:'Balanço Duna', desc:'Estrutura em alumínio com trançado em fibra sintética náutica, ideal para varandas e jardins.' },
     { cat:'balancos', icon:'icon-balanco', tint:'cat-balancos', name:'Balanço Recife', desc:'Assento largo em corda náutica trançada à mão, acabamento resistente à maresia.' },
-    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Marés', desc:'Espreguiçadeira reclinável em fibra sintética, encosto ajustável em múltiplas posições.' },
-    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Vento Sul', desc:'Linhas baixas e minimalistas, perfeita para composições à beira da piscina.' },
-    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Costa Dourada', desc:'Sofá modular de três lugares com poltronas e mesa de centro em fibra trançada.' },
-    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Ilha Bela', desc:'Composição para áreas de convivência, almofadas em tecido náutico impermeável.' },
+    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Marés', desc:'Espreguiçadeira reclinável em fibra sintética, encosto ajustável em múltiplas posições.', img:'assets/img/cadeiras/cadeira1.jpeg' },
+    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Vento Sul', desc:'Linhas baixas e minimalistas, perfeita para composições à beira da piscina.', img:'assets/img/cadeiras/cadeira1.jpeg' },
+    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Costa Dourada', desc:'Sofá modular de três lugares com poltronas e mesa de centro em fibra trançada.', img:'assets/img/conjuntos/conjunto1.jpeg' },
+    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Ilha Bela', desc:'Composição para áreas de convivência, almofadas em tecido náutico impermeável.', img:'assets/img/conjuntos/conjunto2.jpeg' },
+    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Recife', desc:'Conjunto completo para áreas de lazer, com trançado denso e estrutura reforçada.', img:'assets/img/conjuntos/conjunto3.jpeg' },
     { cat:'mesas', icon:'icon-mesa', tint:'cat-mesas', name:'Mesa Coral', desc:'Tampo redondo em vidro temperado com base trançada em corda náutica.' },
     { cat:'mesas', icon:'icon-mesa', tint:'cat-mesas', name:'Mesa Baía', desc:'Mesa de jantar externa para até 6 pessoas, estrutura em alumínio revestido.' },
-    { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Águas Claras', desc:'Espreguiçadeira reclinável, rodízios discretos e tecido de secagem rápida.' },
-    { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Farol', desc:'Design vazado em fibra sintética, leve e fácil de mover ao redor da piscina.' },
+    { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Águas Claras', desc:'Espreguiçadeira reclinável, rodízios discretos e tecido de secagem rápida.', img:'assets/img/piscina/cadeiradepiscina1.jpeg' },
+    { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Farol', desc:'Design vazado em fibra sintética, leve e fácil de mover ao redor da piscina.', img:'assets/img/piscina/cadeiradepiscina1.jpeg' },
     { cat:'personalizados', icon:'icon-personalizado', tint:'cat-personalizados', name:'Projeto Sob Medida', desc:'Dimensões, cores e trançado desenhados especialmente para o seu ambiente.' },
     { cat:'personalizados', icon:'icon-personalizado', tint:'cat-personalizados', name:'Coleção Exclusiva', desc:'Peças autorais criadas em parceria com você, do esboço à entrega.' }
   ];
 
   var PROJECTS = [
-    { icon:'icon-piscina', tint:'m-tint-1', h:'h-l', label:'Área de piscina — Boa Viagem' },
-    { icon:'icon-conjunto', tint:'m-tint-2', h:'h-m', label:'Varanda gourmet — Piedade' },
-    { icon:'icon-chaise', tint:'m-tint-3', h:'h-s', label:'Terraço — Porto de Galinhas' },
+    { icon:'icon-piscina', tint:'m-tint-1', h:'h-l', label:'Área de piscina — Boa Viagem', img:'assets/img/piscina/cadeiradepiscina1.jpeg' },
+    { icon:'icon-conjunto', tint:'m-tint-2', h:'h-m', label:'Varanda gourmet — Piedade', img:'assets/img/conjuntos/conjunto1.jpeg' },
+    { icon:'icon-chaise', tint:'m-tint-3', h:'h-s', label:'Terraço — Porto de Galinhas', img:'assets/img/cadeiras/cadeira1.jpeg' },
     { icon:'icon-balanco', tint:'m-tint-4', h:'h-m', label:'Jardim — Casa Forte' },
     { icon:'icon-mesa', tint:'m-tint-1', h:'h-s', label:'Cobertura — Boa Viagem' },
-    { icon:'icon-personalizado', tint:'m-tint-2', h:'h-l', label:'Projeto sob medida — Olinda' },
-    { icon:'icon-conjunto', tint:'m-tint-3', h:'h-m', label:'Área externa — Candeias' },
+    { icon:'icon-personalizado', tint:'m-tint-2', h:'h-l', label:'Projeto sob medida — Olinda', img:'assets/img/conjuntos/conjunto2.jpeg' },
+    { icon:'icon-conjunto', tint:'m-tint-3', h:'h-m', label:'Área externa — Candeias', img:'assets/img/conjuntos/conjunto3.jpeg' },
     { icon:'icon-piscina', tint:'m-tint-4', h:'h-s', label:'Resort — Porto de Galinhas' }
   ];
 
@@ -151,11 +152,15 @@
   }
 
   function productCardHTML(p){
+    var mediaInner = p.img
+      ? '<img src="'+p.img+'" alt="'+p.name+'" loading="lazy">' +
+        '<div class="p-card__icon">'+svgIcon(p.icon,20)+'</div>'
+      : '<svg class="tex" viewBox="0 0 100 100" preserveAspectRatio="none"><rect width="100" height="100" fill="url(#weave)"/></svg>' +
+        '<div class="p-card__icon">'+svgIcon(p.icon,34)+'</div>';
     return (
-      '<div class="p-card" data-cat="'+p.cat+'">' +
+      '<div class="p-card'+(p.img?' has-photo':'')+'" data-cat="'+p.cat+'">' +
         '<div class="p-card__media '+p.tint+'">' +
-          '<svg class="tex" viewBox="0 0 100 100" preserveAspectRatio="none"><rect width="100" height="100" fill="url(#weave)"/></svg>' +
-          '<div class="p-card__icon">'+svgIcon(p.icon,34)+'</div>' +
+          mediaInner +
         '</div>' +
         '<div class="p-card__body">' +
           '<p class="p-card__cat">'+catLabel(p.cat)+'</p>' +
@@ -198,9 +203,12 @@
   var masonry = document.getElementById('masonry');
 
   function masonryItemHTML(p, i){
+    var mediaInner = p.img
+      ? '<img src="'+p.img+'" alt="'+p.label+'" loading="lazy">'
+      : svgIcon(p.icon,44);
     return (
       '<figure class="m-item" data-index="'+i+'" tabindex="0">' +
-        '<div class="m-item__media '+p.tint+' '+p.h+'">'+svgIcon(p.icon,44)+'</div>' +
+        '<div class="m-item__media '+p.tint+' '+p.h+'">'+mediaInner+'</div>' +
         '<figcaption class="m-item__label">'+p.label+'</figcaption>' +
       '</figure>'
     );
@@ -226,7 +234,9 @@
   function paintLightbox(){
     var p = PROJECTS[lbIndex];
     lightboxImg.className = 'lightbox__img ' + p.tint;
-    lightboxImg.innerHTML = svgIcon(p.icon, 70);
+    lightboxImg.innerHTML = p.img
+      ? '<img src="'+p.img+'" alt="'+p.label+'">'
+      : svgIcon(p.icon, 70);
     lightboxCaption.textContent = p.label;
   }
   mItems.forEach(function(item){

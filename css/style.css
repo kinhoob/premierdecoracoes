@@ -208,7 +208,9 @@ figure{ margin:0; }
   font-weight:800; font-size:20px;
   border:2px solid var(--black);
   flex-shrink:0;
+  overflow:hidden;
 }
+.brand__mark img{ width:100%; height:100%; object-fit:cover; }
 .brand__name{
   font-weight:700; font-size:17px; letter-spacing:-.01em; color:var(--black);
 }
@@ -380,6 +382,15 @@ figure{ margin:0; }
   overflow:hidden;
 }
 .p-card__media svg.tex{ position:absolute; inset:0; width:100%; height:100%; }
+.p-card__media img{
+  position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover;
+  transition:transform var(--dur-l) var(--ease);
+}
+.p-card.has-photo .p-card__icon{
+  position:absolute; bottom:14px; right:14px;
+  width:44px; height:44px;
+}
 .cat-balancos{ background:linear-gradient(135deg,#f3e2ad,#f6c400); }
 .cat-chaise{ background:linear-gradient(135deg,#e9e9e9,#c9c9c9); }
 .cat-conjuntos{ background:linear-gradient(135deg,#ece0c4,#d9c7a3); }
@@ -446,6 +457,10 @@ figure{ margin:0; }
   position:relative;
 }
 .m-item:hover .m-item__media{ transform:scale(1.05); }
+.m-item__media img{
+  position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover;
+}
 .m-item__media.h-s{ height:200px; }
 .m-item__media.h-m{ height:280px; }
 .m-item__media.h-l{ height:360px; }
@@ -481,6 +496,7 @@ figure{ margin:0; }
   overflow:hidden;
 }
 .lightbox.is-open .lightbox__img{ transform:scale(1); }
+.lightbox__img img{ width:100%; height:100%; object-fit:cover; }
 .lightbox__figure figcaption{ color:var(--white); margin-top:18px; font-weight:500; letter-spacing:.02em; }
 .lightbox__close{ position:absolute; top:26px; right:30px; color:var(--white); }
 .lightbox__nav{ position:absolute; top:50%; transform:translateY(-50%); color:var(--white); padding:12px; border-radius:50%; transition:background var(--dur-s) var(--ease); }
