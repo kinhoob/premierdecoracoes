@@ -11,17 +11,17 @@
      DATA
      ---------------------------------------------------------------------- */
   var PRODUCTS = [
-    { cat:'balancos', icon:'icon-balanco', tint:'cat-balancos', name:'Balanço Duna', desc:'Estrutura em alumínio com trançado em fibra sintética náutica, ideal para varandas e jardins.' },
-    { cat:'balancos', icon:'icon-balanco', tint:'cat-balancos', name:'Balanço Recife', desc:'Assento largo em corda náutica trançada à mão, acabamento resistente à maresia.' },
-    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Marés', desc:'Espreguiçadeira reclinável em fibra sintética, encosto ajustável em múltiplas posições.', img:'assets/img/cadeiras/cadeira1.jpeg' },
-    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Vento Sul', desc:'Linhas baixas e minimalistas, perfeita para composições à beira da piscina.', img:'assets/img/cadeiras/cadeira1.jpeg' },
-    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Costa Dourada', desc:'Sofá modular de três lugares com poltronas e mesa de centro em fibra trançada.', img:'assets/img/conjuntos/conjunto1.jpeg' },
-    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Ilha Bela', desc:'Composição para áreas de convivência, almofadas em tecido náutico impermeável.', img:'assets/img/conjuntos/conjunto2.jpeg' },
-    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Recife', desc:'Conjunto completo para áreas de lazer, com trançado denso e estrutura reforçada.', img:'assets/img/conjuntos/conjunto3.jpeg' },
-    { cat:'mesas', icon:'icon-mesa', tint:'cat-mesas', name:'Mesa Coral', desc:'Tampo redondo em vidro temperado com base trançada em corda náutica.' },
-    { cat:'mesas', icon:'icon-mesa', tint:'cat-mesas', name:'Mesa Baía', desc:'Mesa de jantar externa para até 6 pessoas, estrutura em alumínio revestido.' },
+    { cat:'balancos', icon:'icon-balanco', tint:'cat-balancos', name:'Balanço Duna', desc:'Estrutura em alumínio com trançado em fibra sintética náutica, ideal para varandas e jardins.', img:'assets/img/balanco/balanco1.jpg' },
+    { cat:'balancos', icon:'icon-balanco', tint:'cat-balancos', name:'Balanço Recife', desc:'Assento largo em corda náutica trançada à mão, acabamento resistente à maresia.', img:'assets/img/balanco/balanco1.jpg' },
+    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Marés', desc:'Espreguiçadeira reclinável em fibra sintética, encosto ajustável em múltiplas posições.', img:'assets/img/chaise/chaise1.jpeg' },
+    { cat:'chaise', icon:'icon-chaise', tint:'cat-chaise', name:'Chaise Vento Sul', desc:'Linhas baixas e minimalistas, perfeita para composições à beira da piscina.', img:'assets/img/chaise/chaise1.jpeg' },
+    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Costa Dourada', desc:'Mesa redonda para 6 lugares com cadeiras em trançado de fibra sintética, perfeita para áreas gourmet com vista.', img:'assets/img/conjuntos/conjunto1.jpeg' },
+    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Ilha Bela', desc:'Sofá de três lugares com duas poltronas em corda náutica, estofado em tecido náutico impermeável tom areia.', img:'assets/img/conjuntos/conjunto2.jpeg' },
+    { cat:'conjuntos', icon:'icon-conjunto', tint:'cat-conjuntos', name:'Conjunto Recife', desc:'Mesa de jantar estendida para até 10 pessoas, com cadeiras em trançado denso e estrutura reforçada.', img:'assets/img/conjuntos/conjunto3.jpeg' },
+    { cat:'mesas', icon:'icon-mesa', tint:'cat-mesas', name:'Mesa Coral', desc:'Tampo redondo em vidro temperado com base trançada em corda náutica.', img:'assets/img/mesas/mesa1.jpeg' },
+    { cat:'mesas', icon:'icon-mesa', tint:'cat-mesas', name:'Mesa Baía', desc:'Mesa de jantar externa para até 6 pessoas, estrutura em alumínio revestido.', img:'assets/img/mesas/mesa2.jpg' },
     { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Águas Claras', desc:'Espreguiçadeira reclinável, rodízios discretos e tecido de secagem rápida.', img:'assets/img/piscina/cadeiradepiscina1.jpeg' },
-    { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Farol', desc:'Design vazado em fibra sintética, leve e fácil de mover ao redor da piscina.', img:'assets/img/piscina/cadeiradepiscina1.jpeg' },
+    { cat:'piscina', icon:'icon-piscina', tint:'cat-piscina', name:'Cadeira Farol', desc:'Design vazado em fibra sintética, leve e fácil de mover ao redor da piscina.', img:'assets/img/cadeiras/cadeira1.jpeg' },
     { cat:'personalizados', icon:'icon-personalizado', tint:'cat-personalizados', name:'Projeto Sob Medida', desc:'Dimensões, cores e trançado desenhados especialmente para o seu ambiente.' },
     { cat:'personalizados', icon:'icon-personalizado', tint:'cat-personalizados', name:'Coleção Exclusiva', desc:'Peças autorais criadas em parceria com você, do esboço à entrega.' }
   ];
@@ -29,12 +29,12 @@
   var PROJECTS = [
     { icon:'icon-piscina', tint:'m-tint-1', h:'h-l', label:'Área de piscina — Boa Viagem', img:'assets/img/piscina/cadeiradepiscina1.jpeg' },
     { icon:'icon-conjunto', tint:'m-tint-2', h:'h-m', label:'Varanda gourmet — Piedade', img:'assets/img/conjuntos/conjunto1.jpeg' },
-    { icon:'icon-chaise', tint:'m-tint-3', h:'h-s', label:'Terraço — Porto de Galinhas', img:'assets/img/cadeiras/cadeira1.jpeg' },
-    { icon:'icon-balanco', tint:'m-tint-4', h:'h-m', label:'Jardim — Casa Forte' },
-    { icon:'icon-mesa', tint:'m-tint-1', h:'h-s', label:'Cobertura — Boa Viagem' },
+    { icon:'icon-chaise', tint:'m-tint-3', h:'h-s', label:'Terraço — Porto de Galinhas', img:'assets/img/chaise/chaise1.jpeg' },
+    { icon:'icon-balanco', tint:'m-tint-4', h:'h-m', label:'Jardim — Casa Forte', img:'assets/img/balanco/balanco1.jpg' },
+    { icon:'icon-mesa', tint:'m-tint-1', h:'h-s', label:'Cobertura — Boa Viagem', img:'assets/img/mesas/mesa1.jpeg' },
     { icon:'icon-personalizado', tint:'m-tint-2', h:'h-l', label:'Projeto sob medida — Olinda', img:'assets/img/conjuntos/conjunto2.jpeg' },
-    { icon:'icon-conjunto', tint:'m-tint-3', h:'h-m', label:'Área externa — Candeias', img:'assets/img/conjuntos/conjunto3.jpeg' },
-    { icon:'icon-piscina', tint:'m-tint-4', h:'h-s', label:'Resort — Porto de Galinhas' }
+    { icon:'icon-conjunto', tint:'m-tint-3', h:'h-m', label:'Sala de jantar integrada — Candeias', img:'assets/img/conjuntos/conjunto3.jpeg' },
+    { icon:'icon-piscina', tint:'m-tint-4', h:'h-s', label:'Resort — Porto de Galinhas', img:'assets/img/cadeiras/cadeira1.jpeg' }
   ];
 
   var TESTIMONIALS = [
